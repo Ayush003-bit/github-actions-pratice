@@ -20,7 +20,7 @@ jobs:
     # Thats epharmal container will have steps to execute, hence name those steps and use run: run has the command
     steps:
     -  name: say hello to everyone
-    -  run: echo "Hello dosto"
+      run: echo "Hello dosto"
        
 #Steps
 #steps should be inside the jobs
