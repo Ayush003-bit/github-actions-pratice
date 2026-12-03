@@ -1,0 +1,23 @@
+yaml
+# Workflow name
+name: Hello
+
+# When should the workflow run?
+on:
+  workflow_dispatch:
+
+# Jobs
+jobs:
+
+  # First job
+  say_hello:
+
+    # Runner environment
+    runs-on: ubuntu-latest
+
+    # Steps
+    steps:
+
+      # First step
+      - name: Say hello to everyone
+        run: echo "Hello dosto"
