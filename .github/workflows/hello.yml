@@ -14,7 +14,6 @@ on:
 jobs: 
  #1st job so give identation
   say_hello: 
-  # Creates an Ephermal container with ubuntu running
     runs-on: ubuntu-latest
     # Thats epharmal container will have steps to execute, hence name those steps and use run: run has the command
     steps:
