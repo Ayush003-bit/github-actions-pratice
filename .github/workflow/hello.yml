@@ -14,13 +14,13 @@ on:
 
 jobs: 
  #1st job so give identation
-  say Hello: 
+  say_hello: 
     # Creates an Ephermal container with ubuntu running
-    runs on: ubuntu-latest
+    runs-on: ubuntu-latest
     # Thats epharmal container will have steps to execute, hence name those steps and use run: run has the command
     steps:
-      name: say hello to everyone
-      run: echo "Hello dosto"
+    -  name: say hello to everyone
+    -  run: echo "Hello dosto"
        
 #Steps
 #steps should be inside the jobs
