@@ -1,0 +1,14 @@
+name: Pratice
+
+on:
+  workflow_dispatch: 
+
+jobs:
+
+  say-hii:
+    runs-on: ubuntu-latest
+
+      steps:
+        name: hii bhai
+        run: echo "Hii bahi how are you"
+    
