@@ -1,4 +1,5 @@
 # This code is wrriten for checking the leap year
+# Leap year functioning
 # Python program to check if year is a leap year or not
 
 year = 2000
