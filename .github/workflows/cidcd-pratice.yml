@@ -1,0 +1,43 @@
+
+#workflowname
+
+name: CICD-Pratice
+
+#triggers on dispatch
+
+on:
+  workflow_dispatch: 
+
+#jobs
+
+jobs:
+
+  #code
+  code:
+    runs-on: ubuntu-latest
+
+    steps:
+      name: Clone the code from github
+      run: echo "Cloning the code from github"
+
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      name: Build the code on docker
+      run: echo "Building the code on docker so that it runs on every os"
+
+  test:
+   runs-on: ubuntu-latest
+
+   steps:
+     name: Testing the test cases of the code
+     run: echo "Testing the test cases of the code for smooth deployment"
+
+  deploy:
+   runs-on: ubuntu-latest
+
+   steps:
+     name: deploying the code on aws server
+     run: echo "Deploying the code on aws server so that user can access"
+    
