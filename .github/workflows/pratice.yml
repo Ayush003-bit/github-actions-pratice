@@ -9,6 +9,6 @@ jobs:
     runs-on: ubuntu-latest
 
   steps:
-    - name: hii bhai
-      run: echo "Hii bhai kaise hoo"
+    - name: hii bahi
+    run: echo "Hii bhai kaise hoo"
     
