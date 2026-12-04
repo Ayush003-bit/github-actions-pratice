@@ -8,7 +8,7 @@ jobs:
   say-hii:
     runs-on: ubuntu-latest
 
-      steps:
-        name: hii bhai
-        run: echo "Hii bahi how are you"
+  steps:
+    name: hii bhai
+    run: echo "Hii bhai kaise hoo"
     
