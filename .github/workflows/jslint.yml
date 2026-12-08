@@ -1,0 +1,24 @@
+#workflow name
+
+name: JSlint
+
+#Triggers
+
+on:
+  push: 
+    paths: "*.js"
+
+#jobs
+
+jobs:
+
+  code:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout/clone the code
+        uses: actions/checkout@v7
+
+        
+      
+  
