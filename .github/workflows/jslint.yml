@@ -25,7 +25,7 @@ jobs:
 
         #this step run the linters and check the file
       - name: Run linters and check code
-        run: pip ruff .
+        run: ruff check .
 
         
         
