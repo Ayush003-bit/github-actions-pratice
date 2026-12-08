@@ -19,6 +19,18 @@ jobs:
       - name: Checkout/clone the code
         uses: actions/checkout@v7
 
+        #this step install the lintng tool
+      - name: Install the linting tool
+        run: pip install ruff
+
+        #this step run the linters and check the file
+      - name: Run linters and check code
+        run: pip ruff .
+
+        
+        
+     
+
         
       
   
